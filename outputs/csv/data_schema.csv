@@ -1,0 +1,12 @@
+column,dtype,missing_values,unique_values
+date,str,0,35040
+Usage_kWh,float64,0,3343
+Lagging_Current_Reactive.Power_kVarh,float64,0,1954
+Leading_Current_Reactive_Power_kVarh,float64,0,768
+CO2(tCO2),float64,0,8
+Lagging_Current_Power_Factor,float64,0,5079
+Leading_Current_Power_Factor,float64,0,3366
+NSM,int64,0,96
+WeekStatus,str,0,2
+Day_of_week,str,0,7
+Load_Type,str,0,3

@@ -1,0 +1,7 @@
+create_folder_files.ipynb
+
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
