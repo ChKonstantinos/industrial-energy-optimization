@@ -204,6 +204,19 @@ This project demonstrates how data-driven analytics can:
 
 ---
 
+## 📊 Dashboard
+
+The project includes an interactive Power BI dashboard for exploring:
+
+- Energy consumption patterns
+- Cost drivers
+- Inefficiency detection
+- Optimization opportunities
+
+📁 File: dashboards/industrial_energy_optimization_dashboard.pbix
+
+---
+
 ## 🚀 Future Improvements
 
 * Real-time data integration
